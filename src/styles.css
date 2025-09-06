@@ -1,0 +1,38 @@
+body {
+    background-color: rebeccapurple;
+}
+
+#content {
+    max-width: 80%;
+    border: 1px solid black;
+    margin: 0 auto;
+}
+
+h1,h2,h3 {
+    text-align: center;
+}
+
+p {
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: .5em;
+}
+
+.heroImg {
+    border: solid 5px black;
+    display: block;
+    margin: 0 auto;
+    min-width: 70%;
+    min-height: 30%;
+}
+
+.active {
+    display: block;
+}
+.inactive {
+    display: hidden;
+}
